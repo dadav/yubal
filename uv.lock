@@ -1644,7 +1644,7 @@ wheels = [
 
 [[package]]
 name = "yubal"
-version = "0.11.2"
+version = "0.11.3"
 source = { editable = "packages/yubal" }
 dependencies = [
     { name = "deno" },
@@ -1684,7 +1684,7 @@ provides-extras = ["cli"]
 
 [[package]]
 name = "yubal-api"
-version = "0.11.2"
+version = "0.11.3"
 source = { editable = "packages/api" }
 dependencies = [
     { name = "alembic" },
@@ -1713,7 +1713,7 @@ requires-dist = [
 
 [[package]]
 name = "yubal-workspace"
-version = "0.11.2"
+version = "0.11.3"
 source = { virtual = "." }
 
 [package.dev-dependencies]
